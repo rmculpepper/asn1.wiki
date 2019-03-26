@@ -1,0 +1,4 @@
+- https://www.itu.int/ITU-T/studygroups/com17/languages/
+- http://www.oss.com/asn1/resources/books-whitepapers-pubs/asn1-books.html
+- https://sites.google.com/site/ramaswamyr/article/parsing-asn-1
+- http://lionet.info/asn1c/compiler.html
